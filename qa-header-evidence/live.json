@@ -1,0 +1,20 @@
+[
+  {
+    "id": "chevronBack",
+    "bounds": {
+      "height": 43,
+      "width": 41,
+      "x": 24,
+      "y": 104
+    }
+  },
+  {
+    "id": "sideMenuButton",
+    "bounds": {
+      "height": 32,
+      "width": 31,
+      "x": 657,
+      "y": 110
+    }
+  }
+]
